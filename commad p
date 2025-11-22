@@ -1,0 +1,12 @@
+Microsoft Windows [Version 10.0.26100.7171]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\User>cd Desktop
+
+C:\Users\User\Desktop>npm -v
+10.8.2
+
+C:\Users\User\Desktop>npm init react-app myfirstapp
+
+> npx
+> create-react-app myfirstapp
